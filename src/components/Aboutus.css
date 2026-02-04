@@ -1,0 +1,74 @@
+.about-us-section {
+  background-color: #232222; /* change as needed */
+}
+
+.about-lottie {
+  width: 100%;
+  height: auto;
+  position: absolute;
+}
+
+.about-description {
+  font-size: 1.1rem;
+  line-height: 1.7;
+  color: #555;
+}
+
+.banner-title{
+     background: transparent linear-gradient(95deg, #7B592F 0%, #A88647 14%, #C8A558 26%, #BA9751 36%, #FFE0B4 45%, #FFE0B4 56%, #FFE0B4 66%, #FFE0B4 77%, #C8A558 88%, #C8A558 100%) 0% 0% no-repeat padding-box;
+    -webkit-background-clip: text;
+            background-clip: text;
+    -webkit-text-fill-color: transparent;
+        margin-bottom: 0px;
+        padding-top: 5%;
+        font-family: 'BonVivantSerifBold';
+        font-size: 4.5rem;
+        line-height: 1.1;
+            font-weight: 500;
+}
+.about-us-text-outer {
+    text-align: center;
+    width: 80%;
+    margin: 0 auto;
+    padding-top: 1% !important;
+        padding-bottom: 5%;
+}
+.project-text-single {
+    color: #ffffff;
+    font-family: 'Montserrat-Regular';
+    font-size: 15px;
+}
+.banner-title {
+    padding-top: 5% !important;
+}
+.about-us-section .banner-text1 {
+    text-align: center !important;
+    padding-left: 0%;
+}
+
+
+/* Mobile adjustments */
+@media (max-width: 768px) {
+  .about-title {
+    font-size: 2rem;
+  }
+
+  .about-description {
+    font-size: 1rem;
+  }
+}
+
+/*767px*/
+@media (max-width: 767px) {
+.about-us-section h3.banner-title {
+    font-size: 1.8rem;
+    padding-top: 10% !important;
+}
+.about-us-text-outer {
+    text-align: center;
+    width: 90%;
+    margin: 0 auto;
+    padding-top: 5% !important;
+    padding-bottom: 10%;
+}
+}

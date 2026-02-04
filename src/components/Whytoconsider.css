@@ -1,0 +1,69 @@
+.banner-title, 
+.banner-subtitle {
+    background: transparent linear-gradient(95deg, #7B592F 0%, #A88647 14%, #C8A558 26%, #BA9751 36%, #FFE0B4 45%, #FFE0B4 56%, #FFE0B4 66%, #FFE0B4 77%, #C8A558 88%, #C8A558 100%) 0% 0% no-repeat padding-box;
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin-bottom: 0px;
+}
+.custom-consider-title, 
+.custom-consider-text {
+    text-align: center;
+    font-family: Montserrat-Regular;
+}
+.custom-consider-title {
+    font-size: 18px;
+    line-height: normal;
+}
+.custom-consider-title {
+    padding-top: 5%;
+}
+.custom-consider-text {
+    padding: 2% 10%;
+    font-size: 12px;
+}
+.mob-only {
+    display: none;
+}
+.desktop-only {
+    display: block;
+}
+.about-separator {
+    width: 100%;
+}
+.vision-mission-right-outer {
+  border-left: 2px solid transparent;
+  background-image: url("../assets/aboutGradientLinevertical.png");
+  background-repeat: no-repeat;
+  }
+
+.padding-l-0{
+    padding-left: 0px !important;
+}
+.padding-r-0{
+    padding-right: 0px !important;
+}
+.section-padding {
+    padding: 5% 0%;
+}
+
+
+/*767px*/
+@media (max-width: 767px) {
+.why-consider-section .banner-title {
+    font-size: 1.8rem;
+    padding-top: 10% !important;
+}
+.why-consider-section .align-items-center.justify-content-center {
+    margin-bottom: 0px !important;
+}
+    .mob-only {
+        display: block;
+    }
+        .desktop-only {
+        display: none;
+    }
+    .vision-mission-right-outer{
+        display: none;
+    }
+}

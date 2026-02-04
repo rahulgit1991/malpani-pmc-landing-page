@@ -1,0 +1,119 @@
+
+.contact-us {
+    background-color: #232222 !important;
+}
+.contact-us .banner-title, 
+.contact-us .banner-subtitle {
+    color: #ffffff !important;
+    background: none;
+    background-clip: initial !important;
+    -webkit-text-fill-color: initial;
+        font-size: 3.5rem;
+}
+.contact-us .content-text {
+    color: #ffffff;
+    font-family: 'Montserrat-Light';
+    font-family: Montserrat-Regular;
+    padding-top: 2%;
+}
+.contact-row {
+    align-items: center;
+        padding-bottom: 2%;
+}
+.view-all-cta {
+    margin: 0 auto;
+    text-align: center;
+    border: 1px solid #be9b53;
+    width: auto;
+    border-radius: 50px;
+    padding: 10px 30px;
+    font-size: 13px;
+    text-decoration: none;
+    color: #ffffff;
+    font-family: 'Montserrat-Regular';
+    letter-spacing: 1px;
+}
+.form-control {
+    border-bottom: 1px solid #707070 !important;
+    background: transparent;
+    outline: none;
+    border: 0px;
+    border-radius: 0px;
+        color: #ffffff;
+}
+.custom-form{
+  padding-top: 5%;
+}
+.custom-form .view-all-cta {
+    background: transparent;
+        margin-top: 3%;
+}
+input[type='number'] {
+    -moz-appearance:textfield;
+}
+
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+}
+.form-control:focus {
+    color: #ffffff;
+    background-color: #fff;
+    border-color: transparent;
+    outline: 0;
+    box-shadow: none;
+    background: transparent;
+}
+.contact-separate {
+    padding-top: 5%;
+    margin: 0 auto;
+    display: block;
+        width: 100%;
+
+    text-align: center;
+}
+.form-control::-webkit-input-placeholder { /* Chrome/Opera/Safari */
+  color: #ffffff;
+  opacity:1;
+}
+
+.form-control::placeholder { /* Chrome, Firefox, Opera, Safari 10.1+ */
+  color: #ffffff;
+  opacity:1; /* Firefox */
+}
+
+.form-control:-ms-input-placeholder { /* Internet Explorer 10-11 */
+  color: #ffffff;
+  opacity:1;
+}
+
+.form-control::-ms-input-placeholder { /* Microsoft Edge */
+  color: #ffffff;
+  opacity:1;
+}
+
+.form-control::-moz-placeholder { /* Firefox 19+ */
+  color: #ffffff;
+  opacity:1;
+}
+
+.form-control:-moz-placeholder { /* Firefox 18- */
+  color: #ffffff;
+  opacity:1;
+}
+
+/*767px*/
+@media (max-width: 767px) {
+.contact-us .banner-title, 
+.contact-us .banner-subtitle{
+        font-size: 1.8rem;
+        text-align: center;
+    }
+.contact-us .content-text p {
+        font-size: 14px;
+        text-align: center;
+    }
+        .contact-separate {
+        padding-top: 10%;
+    }
+}

@@ -1,0 +1,57 @@
+.project-stakeholder {
+  text-align: center;
+  padding: 20px;
+}
+
+.stakeholder-img {
+  width: 100%;
+  /* max-width: 260px; */
+  margin: 0 auto 15px;
+  display: block;
+}
+
+.projects-list-title {
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.our-team-position {
+  font-size: 14px;
+  opacity: 0.8;
+}
+
+/* Swiper dots spacing */
+.swiper-pagination {
+  margin-top: 20px;
+}
+.projects-list-title, .our-team-position {
+    display: none;
+}
+.our-team-section {
+    background: url("../assets/Projects-Bg-texture.jpg");
+    background-size: cover;
+}
+.our-team-section .banner-title{
+    padding-top: 0px !important;
+}
+
+.our-team-desktop {
+    width: 90%;
+    margin: 0 auto;
+    padding-top: 2%;
+}
+.swiper-pagination-bullet-active {
+    opacity: var(--swiper-pagination-bullet-opacity, 1);
+    background: #b4924e !important;
+}
+.swiper-pagination-bullet{
+      background: #ccc;
+}
+
+/*767px*/
+@media (max-width: 767px) {
+.our-team-section .banner-title {
+    font-size: 1.8rem;
+    padding-top: 10% !important;
+}
+}

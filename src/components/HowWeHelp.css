@@ -1,0 +1,59 @@
+.howwehelp-section {
+    background: none;
+    background-color: #edeae5;
+}
+.howwehelp-section .banner-title{
+    padding-top: 0px;
+}
+.howwehelp-section .banner-text1 {
+    text-align: left !important;
+    padding-left: 7%;
+}
+.project-highlights-four-row {
+    width: 90%;
+    margin: 0 auto;
+    padding: 20px 0px 0px;
+}
+.howwehelp-section .how-we-help-icon {
+    padding-bottom: 10px;
+}
+.project-highlights-four-title {
+    font-family: BonVivantSerifBold;
+    font-size: 24px;
+}
+.project-highlights-four-text {
+    font-family: Montserrat-Light;
+    font-size: 16px;
+}
+.project-highlights-four-single {
+    border-right: 2px solid transparent;
+    padding: 0px 20px 0px 30px;
+    border-image: url("../assets/aboutGradientLinevertical.png");
+}
+
+.howwehelp-section .banner-title {
+    padding-top: 0px !important;
+}
+
+
+/*767px*/
+@media (max-width: 767px) {
+.howwehelp-section .banner-text1 {
+    text-align: left !important;
+}
+.howwehelp-section .banner-title {
+    font-size: 1.8rem;
+    padding-top: 10% !important;
+}
+.howwehelp-section .banner-subtitle {
+    padding-left: 2%;
+}
+.project-highlights-four-single {
+    padding: 0px 0px 0px 0px;
+}
+.howwehelp-section * {
+    text-align: center;
+}
+
+
+}

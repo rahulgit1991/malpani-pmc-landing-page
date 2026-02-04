@@ -1,0 +1,47 @@
+.project-highlights h3.banner-title{
+    padding-top:0px !important;
+}
+.project-highlights{
+        background: none;
+    background-color: #edeae5;
+}
+.project-highlights .banner-text1 {
+    text-align: left !important;
+    padding-left: 7%;
+}
+
+.project-highlights .banner-subtitle {
+    padding-left: 1%;
+}
+.project-highlights-four-single {
+    border-image: none;
+    padding: 0px 30px 30px 30px;
+}
+.malpani-pmc-dot {
+    width: 10px !important;
+    height: 10px !important;
+    background: #7d5c33;
+    display: inline-block;
+    border-radius: 10px;
+    margin-right: 10px;
+    vertical-align: middle;
+}
+
+
+/*767px*/
+@media (max-width: 767px) {
+.project-highlights h3.banner-title {
+    font-size: 1.8rem;
+    padding-top: 10% !important;
+}
+.project-highlights-four-single {
+    padding: 0px 0px 30px 0px;
+}
+.project-highlights-four-row {
+    text-align: center;
+}
+.project-highlights .banner-text1 {
+    text-align: center !important;
+    padding-left: 0%;
+}
+}

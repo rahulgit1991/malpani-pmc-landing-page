@@ -1,0 +1,40 @@
+.sectore-we-specialize h3.banner-title{
+    padding-top:0px !important;
+}
+.our-mission-text {
+    padding: 0px !important;
+    text-align: center;
+}
+.sectore-we-specialize img.how-we-help-icon {
+    text-align: center !important;
+    margin: 0 auto;
+    display: block;
+    padding-bottom: 0px !important;
+    padding-top: 30px;
+}
+.sectore-we-specialize .sector-title {
+    color: #ffffff;
+    font-family: 'BonVivantSerifBold';
+    padding: 4% 0px 4%;
+    text-align: center !important;
+    font-size: 20px;
+}
+.sectore-we-specialize{
+    padding-bottom: 20px;
+}
+
+
+/*767px*/
+@media (max-width: 767px) {
+.sectore-we-specialize h3.banner-title {
+    padding-top: 10% !important;
+    font-size: 1.8rem;
+}
+.sectore-we-specialize .our-mission-text.vision-mission-right-outer {
+        display: block;
+    }
+.sectore-we-specialize .vision-mission-right-outer {
+        border-left: 0px !important;
+        background-image: none;
+    }
+}
